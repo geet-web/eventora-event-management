@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Eventora</div>
+
+    <nav class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="explore.html">Explore Events</a>
+    <a href="dashboard.html">Dashboard</a>
+</nav>
+
+    <div class="nav-auth">
+    <a href="login.html" class="login-link">Log In</a>
+    <a href="register.html" class="signup-btn">Sign Up</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+
+        <span class="tag">✦ Your Events, Elevated</span>
+
+        <h1>
+            Plan.<br>
+            Organize.<br>
+            <span>Celebrate.</span>
+        </h1>
+
+        <p>
+            Create unforgettable events with powerful tools,
+            beautiful design, and seamless management — all in one place.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search events by name, category, or location...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="hero-buttons">
+            <button class="primary-btn" id="createEventBtn">Create Event →</button>
+            <button class="outline-btn" id="exploreBtn">Explore Events</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+
+    <div class="section-header">
+        <h2>Browse by <span>Category</span></h2>
+        <p>Find the perfect event type that matches your vision</p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card" data-category="Corporate">
+            <div class="icon">🏢</div>
+            <h3>Corporate Events</h3>
+            <p>124 events</p>
+        </div>
+
+        <div class="category-card" data-category="Weddings">
+            <div class="icon">💍</div>
+            <h3>Weddings</h3>
+            <p>89 events</p>
+        </div>
+
+        <div class="category-card" data-category="Tech">
+            <div class="icon">💻</div>
+            <h3>Tech Conferences</h3>
+            <p>201 events</p>
+        </div>
+
+        <div class="category-card" data-category="College">
+            <div class="icon">🎓</div>
+            <h3>College Fests</h3>
+            <p>56 events</p>
+        </div>
+
+        <div class="category-card" data-category="Private">
+            <div class="icon">🎉</div>
+            <h3>Private Parties</h3>
+            <p>167 events</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURED EVENTS -->
+<section class="featured">
+
+    <div class="section-header">
+        <h2>Featured <span>Events</span></h2>
+        <p>Discover the most popular upcoming events near you</p>
+    </div>
+
+    <div class="event-grid">
+
+        <div class="event-card">
+            <div class="event-image">
+                <span class="badge">Tech Conference</span>
+                <span class="price">$199</span>
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678">
+            </div>
+            <div class="event-content">
+                <h3>Tech Innovation Summit 2026</h3>
+                <p>Mar 15, 2026 • San Francisco, CA</p>
+                <p>1250 attending</p>
+                <button class="details-btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-image">
+                <span class="badge">Wedding</span>
+                <span class="price">Free</span>
+                <img src="https://images.unsplash.com/photo-1515169067868-5387ec356754">
+            </div>
+            <div class="event-content">
+                <h3>Spring Garden Wedding Expo</h3>
+                <p>Apr 8, 2026 • New York, NY</p>
+                <p>380 attending</p>
+                <button class="details-btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-image">
+                <span class="badge">Corporate</span>
+                <span class="price">$49</span>
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+            </div>
+            <div class="event-content">
+                <h3>Startup Pitch Night</h3>
+                <p>Mar 22, 2026 • Austin, TX</p>
+                <p>520 attending</p>
+                <button class="details-btn">View Details</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h3>Eventora</h3>
+            <p>Your all-in-one event management platform
+                for creating unforgettable experiences.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Platform</h4>
+            <a href="#">Browse Events</a>
+            <a href="#">Create Event</a>
+            <a href="#">Dashboard</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Categories</h4>
+            <a href="#">Corporate</a>
+            <a href="#">Weddings</a>
+            <a href="#">Tech Conferences</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Eventora. All rights reserved.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

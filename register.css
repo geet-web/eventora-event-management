@@ -1,0 +1,141 @@
+:root {
+    --midnight: #2B0000;
+    --dark-carmine: #800020;
+    --black-cherry: #3A0000;
+    --diamond: #FFFFFF;
+    --silver: #E5E5E5;
+}
+
+/* Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, var(--midnight), var(--dark-carmine));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card */
+.auth-card {
+    background: var(--diamond);
+    width: 420px;
+    padding: 45px 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+}
+
+/* Logo */
+.logo {
+    text-align: center;
+    font-weight: 600;
+    color: var(--dark-carmine);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.logo-icon {
+    margin-right: 6px;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Labels */
+label {
+    font-size: 13px;
+    margin-top: 15px;
+    display: block;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #f6f6f6;
+    border-radius: 10px;
+    padding: 0 12px;
+    margin-top: 6px;
+}
+
+.input-group span {
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.input-group input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 12px 5px;
+    outline: none;
+}
+
+.password button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Role */
+.role-label {
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.role-options {
+    display: flex;
+    gap: 25px;
+    margin: 10px 0 15px;
+}
+
+/* Terms */
+.terms {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.terms a {
+    color: var(--dark-carmine);
+    text-decoration: none;
+}
+
+/* Button */
+.primary-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(to right, var(--dark-carmine), #B22222);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: var(--black-cherry);
+}
+
+/* Bottom text */
+.bottom-text {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.bottom-text a {
+    color: var(--dark-carmine);
+    text-decoration: none;
+}

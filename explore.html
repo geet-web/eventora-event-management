@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Events - Eventora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Eventora</div>
+
+    <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="explore.html" class="active">Explore Events</a>
+    <a href="dashboard.html">Dashboard</a>
+</nav>
+
+    <div class="nav-auth">
+    <a href="login.html" class="login-link">Log In</a>
+    <a href="register.html" class="signup-btn">Sign Up</a>
+</div>
+</header>
+
+<!-- EXPLORE HEADER -->
+<section class="explore-header">
+    <h1>Explore <span>Events</span></h1>
+    <p>Find events that match your interests</p>
+
+    <div class="search-box">
+        <input type="text" id="exploreSearch" placeholder="Search events...">
+    </div>
+
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Tech">Tech Conference</button>
+        <button class="filter-btn" data-category="Wedding">Wedding</button>
+        <button class="filter-btn" data-category="Corporate">Corporate</button>
+        <button class="filter-btn" data-category="College">College Fest</button>
+        <button class="filter-btn" data-category="Private">Private Party</button>
+    </div>
+</section>
+
+<!-- EVENT GRID -->
+<section class="explore-events">
+    <div class="event-grid" id="exploreGrid">
+        <!-- Events Rendered by JS -->
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3>Eventora</h3>
+            <p>Your all-in-one event management platform
+                for creating unforgettable experiences.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Platform</h4>
+            <a href="#">Browse Events</a>
+            <a href="#">Create Event</a>
+            <a href="#">Dashboard</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Categories</h4>
+            <a href="#">Corporate</a>
+            <a href="#">Weddings</a>
+            <a href="#">Tech Conferences</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Eventora. All rights reserved.
+    </div>
+</footer>
+
+<script src="explore.js"></script>
+</body>
+</html>

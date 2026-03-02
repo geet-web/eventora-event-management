@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Organizer Dashboard - Eventora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Eventora</div>
+
+    <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="explore.html">Explore Events</a>
+    <a href="dashboard.html" class="active">Dashboard</a>
+</nav>
+
+    <div class="auth-buttons">
+    <div class="nav-auth">
+    <a href="login.html" class="login-link">Log In</a>
+    <a href="register.html" class="signup-btn">Sign Up</a>
+</div>
+</header>
+
+<section class="dashboard-container">
+
+    <div class="dashboard-header">
+        <h1>Organizer <span>Dashboard</span></h1>
+        <p>Manage your events, track bookings, and plan budgets</p>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon">🎟️</div>
+            <h2>12</h2>
+            <p>Total Events</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">📊</div>
+            <h2>3,482</h2>
+            <p>Tickets Sold</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <h2>2,891</h2>
+            <p>Total Attendees</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">💰</div>
+            <h2>$48,200</h2>
+            <p>Revenue</p>
+        </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="dashboard-tabs">
+    <button class="tab active" data-tab="create">+ Create Event</button>
+    <button class="tab" data-tab="bookings">Bookings</button>
+    <button class="tab" data-tab="budget">Budget Planner</button>
+</div>
+
+    <!-- FORM CARD -->
+     <div class="tab-content active" id="create">
+    <div class="form-card">
+        <h2>Create New Event</h2>
+
+        <form class="dashboard-form">
+
+            <label>Event Title</label>
+            <input type="text" placeholder="e.g., Annual Tech Conference">
+
+            <div class="row">
+                <div>
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+                <div>
+                    <label>Time</label>
+                    <input type="time">
+                </div>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label>Location</label>
+                    <input type="text" placeholder="Venue, City">
+                </div>
+                <div>
+                    <label>Ticket Price</label>
+                    <input type="number" placeholder="$0 for free">
+                </div>
+            </div>
+
+            <label>Category</label>
+            <select>
+                <option>Corporate Events</option>
+                <option>Weddings</option>
+                <option>Tech Conferences</option>
+            </select>
+
+            <label>Description</label>
+            <textarea placeholder="Tell attendees about your event..."></textarea>
+
+            <button type="submit" class="create-btn">
+                + Create Event
+            </button>
+
+        </form>
+    </div>
+</div>
+<!-- BOOKINGS TAB STARTS HERE -->
+<div class="tab-content" id="bookings">
+    <div class="form-card">
+        <h2>Manage Bookings</h2>
+
+        <table class="booking-table">
+            <thead>
+                <tr>
+                    <th>Event</th>
+                    <th>Attendee</th>
+                    <th>Tickets</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tech Innovation Summit</td>
+                    <td>John Doe</td>
+                    <td>2</td>
+                    <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+                <tr>
+                    <td>Startup Pitch Night</td>
+                    <td>Jane Smith</td>
+                    <td>1</td>
+                    <td><span class="status pending">Pending</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<div class="tab-content" id="budget">
+
+    <div class="form-card">
+        <h2>Smart Budget Planner</h2>
+        <p style="color:#C0C0C0; margin-bottom:20px;">
+            Get estimated cost breakdown for your event
+        </p>
+
+        <div class="budget-inputs">
+            <div>
+                <label>Event Type</label>
+                <select id="eventType">
+                    <option>Corporate Events</option>
+                    <option>Wedding</option>
+                    <option>College Fest</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Total Budget ($)</label>
+                <input type="number" id="totalBudget" value="16500">
+            </div>
+        </div>
+
+        <div class="budget-breakdown" id="budgetBreakdown">
+            <!-- JS will generate breakdown here -->
+        </div>
+
+        <div class="budget-total">
+            <span>Total Estimated Budget</span>
+            <strong id="budgetTotal">$16,500</strong>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>Eventora</h3>
+            <p>Your all-in-one event management platform
+               for creating unforgettable experiences.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Platform</h4>
+            <a href="explore.html">Browse Events</a>
+            <a href="#">Create Event</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Categories</h4>
+            <a href="#">Corporate</a>
+            <a href="#">Weddings</a>
+            <a href="#">Tech Conferences</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Eventora. All rights reserved.
+    </div>
+</footer>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
